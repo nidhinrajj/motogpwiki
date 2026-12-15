@@ -1,0 +1,5418 @@
+{
+ "generated": "2026-12-15T11:56:40.064Z",
+ "classes": [
+  {
+   "key": "premier",
+   "short": "Premier",
+   "names": "500cc → MotoGP",
+   "labels": [
+    [
+     1949,
+     "500cc"
+    ],
+    [
+     2002,
+     "MotoGP"
+    ]
+   ],
+   "from": 1949,
+   "to": null
+  },
+  {
+   "key": "350cc",
+   "short": "350cc",
+   "names": "350cc",
+   "labels": [
+    [
+     1949,
+     "350cc"
+    ]
+   ],
+   "from": 1949,
+   "to": 1982
+  },
+  {
+   "key": "intermediate",
+   "short": "Intermediate",
+   "names": "250cc → Moto2",
+   "labels": [
+    [
+     1949,
+     "250cc"
+    ],
+    [
+     2010,
+     "Moto2"
+    ]
+   ],
+   "from": 1949,
+   "to": null
+  },
+  {
+   "key": "lightweight",
+   "short": "Lightweight",
+   "names": "125cc → Moto3",
+   "labels": [
+    [
+     1949,
+     "125cc"
+    ],
+    [
+     2012,
+     "Moto3"
+    ]
+   ],
+   "from": 1949,
+   "to": null
+  },
+  {
+   "key": "50cc-80cc",
+   "short": "50cc / 80cc",
+   "names": "50cc → 80cc",
+   "labels": [
+    [
+     1962,
+     "50cc"
+    ],
+    [
+     1984,
+     "80cc"
+    ]
+   ],
+   "from": 1962,
+   "to": 1989
+  },
+  {
+   "key": "sidecar",
+   "short": "Sidecar",
+   "names": "Sidecars",
+   "labels": [
+    [
+     1949,
+     "Sidecar"
+    ]
+   ],
+   "from": 1949,
+   "to": 1996
+  },
+  {
+   "key": "motoe",
+   "short": "MotoE",
+   "names": "MotoE (electric)",
+   "labels": [
+    [
+     2019,
+     "MotoE"
+    ]
+   ],
+   "from": 2019,
+   "to": null
+  }
+ ],
+ "seasons": [
+  {
+   "year": 2026,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2026 MotoGP World Championship",
+     "rounds": 22,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Ducati",
+      "team": "Ducati Lenovo Team",
+      "points": 459
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2026 Moto2 World Championship",
+     "rounds": 22,
+     "raceData": true,
+     "champion": {
+      "rider": "Manuel González",
+      "flag": "Spain",
+      "bike": "Kalex",
+      "team": "Liqui Moly Dynavolt Intact GP",
+      "points": 302.5
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2026 Moto3 World Championship",
+     "rounds": 22,
+     "raceData": true,
+     "champion": {
+      "rider": "Máximo Quiles",
+      "flag": "Spain",
+      "bike": "KTM",
+      "team": "CFMoto Aspar Team",
+      "points": 433
+     },
+     "constructorChampion": "KTM"
+    }
+   }
+  },
+  {
+   "year": 2025,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2025 MotoGP World Championship",
+     "rounds": 22,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Ducati",
+      "team": "Ducati Lenovo Team",
+      "points": 545
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2025 Moto2 World Championship",
+     "rounds": 22,
+     "raceData": true,
+     "champion": {
+      "rider": "Diogo Moreira",
+      "flag": "Brazil",
+      "bike": "Kalex",
+      "team": "Italtrans Racing Team",
+      "points": 287
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2025 Moto3 World Championship",
+     "rounds": 22,
+     "raceData": true,
+     "champion": {
+      "rider": "José Antonio Rueda",
+      "flag": "Spain",
+      "bike": "KTM",
+      "team": "Red Bull KTM Ajo",
+      "points": 365
+     },
+     "constructorChampion": "KTM"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2025 MotoE World Championship",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Alessandro Zaccone",
+      "flag": "Italy",
+      "bike": null,
+      "team": "Aruba Cloud MotoE Team",
+      "points": 198
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2024,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2024 MotoGP World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Martín",
+      "flag": "Spain",
+      "bike": "Ducati",
+      "team": "Prima Pramac Racing",
+      "points": 508
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2024 Moto2 World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Ai Ogura",
+      "flag": "Japan",
+      "bike": "Boscoscuro",
+      "team": "MT Helmets – MSi",
+      "points": 274
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2024 Moto3 World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "David Alonso",
+      "flag": "Colombia",
+      "bike": "CFMoto",
+      "team": "CFMoto Aspar Team",
+      "points": 421
+     },
+     "constructorChampion": "CFMoto"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2024 MotoE World Championship",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Héctor Garzó",
+      "flag": "Spain",
+      "bike": null,
+      "team": "Dynavolt Intact GP MotoE",
+      "points": 246
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2023,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2023 MotoGP World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Francesco Bagnaia",
+      "flag": "Italy",
+      "bike": "Ducati",
+      "team": "Ducati Lenovo Team",
+      "points": 467
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2023 Moto2 World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Pedro Acosta",
+      "flag": "Spain",
+      "bike": "Kalex",
+      "team": "Red Bull KTM Ajo",
+      "points": 332.5
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2023 Moto3 World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Jaume Masià",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Leopard Racing",
+      "points": 274
+     },
+     "constructorChampion": "KTM"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2023 MotoE World Championship",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Mattia Casadei",
+      "flag": "Italy",
+      "bike": null,
+      "team": "HP Pons Los40",
+      "points": 260
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2022,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2022 MotoGP World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Francesco Bagnaia",
+      "flag": "Italy",
+      "bike": "Ducati",
+      "team": "Ducati Lenovo Team",
+      "points": 265
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2022 Moto2 World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Augusto Fernández",
+      "flag": "Spain",
+      "bike": "Kalex",
+      "team": "Red Bull KTM Ajo",
+      "points": 271.5
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2022 Moto3 World Championship",
+     "rounds": 20,
+     "raceData": true,
+     "champion": {
+      "rider": "Izan Guevara",
+      "flag": "Spain",
+      "bike": "GasGas",
+      "team": "GasGas Aspar Team",
+      "points": 319
+     },
+     "constructorChampion": "GasGas"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2022 MotoE World Cup",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Dominique Aegerter",
+      "flag": "Switzerland",
+      "bike": null,
+      "team": null,
+      "points": 227
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2021,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2021 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Fabio Quartararo",
+      "flag": "France",
+      "bike": "Yamaha",
+      "team": "Monster Energy Yamaha MotoGP",
+      "points": 278
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2021 Moto2 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Remy Gardner",
+      "flag": "Australia",
+      "bike": "Kalex",
+      "team": "Red Bull KTM Ajo",
+      "points": 311
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2021 Moto3 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Pedro Acosta",
+      "flag": "Spain",
+      "bike": "KTM",
+      "team": "Red Bull KTM Ajo",
+      "points": 259
+     },
+     "constructorChampion": "KTM"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2021 MotoE World Cup",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Jordi Torres",
+      "flag": "Spain",
+      "bike": null,
+      "team": null,
+      "points": 100
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2020,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2020 MotoGP World Championship",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Joan Mir",
+      "flag": "Spain",
+      "bike": "Suzuki",
+      "team": "Team Suzuki Ecstar",
+      "points": 171
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2020 Moto2 World Championship",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Enea Bastianini",
+      "flag": "Italy",
+      "bike": "Kalex",
+      "team": "Italtrans Racing Team",
+      "points": 205
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2020 Moto3 World Championship",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Albert Arenas",
+      "flag": "Spain",
+      "bike": "KTM",
+      "team": "Gaviota Aspar Team Moto3",
+      "points": 174
+     },
+     "constructorChampion": "Honda"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2020 MotoE World Cup",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Jordi Torres",
+      "flag": "Spain",
+      "bike": null,
+      "team": null,
+      "points": 114
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2019,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2019 MotoGP World Championship",
+     "rounds": 19,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 420
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2019 Moto2 World Championship",
+     "rounds": 19,
+     "raceData": true,
+     "champion": {
+      "rider": "Álex Márquez",
+      "flag": "Spain",
+      "bike": "Kalex",
+      "team": "EG 0,0 Marc VDS",
+      "points": 262
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2019 Moto3 World Championship",
+     "rounds": 19,
+     "raceData": true,
+     "champion": {
+      "rider": "Lorenzo Dalla Porta",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": "Leopard Racing",
+      "points": 279
+     },
+     "constructorChampion": "Honda"
+    },
+    "motoe": {
+     "name": "MotoE",
+     "title": "2019 MotoE World Cup",
+     "rounds": 4,
+     "raceData": true,
+     "champion": {
+      "rider": "Matteo Ferrari",
+      "flag": "Italy",
+      "bike": null,
+      "team": null,
+      "points": 99
+     },
+     "constructorChampion": null
+    }
+   }
+  },
+  {
+   "year": 2018,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2018 MotoGP World Championship",
+     "rounds": 19,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 321
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2018 Moto2 World Championship",
+     "rounds": 19,
+     "raceData": true,
+     "champion": {
+      "rider": "Francesco Bagnaia",
+      "flag": "Italy",
+      "bike": "Kalex",
+      "team": "Sky Racing Team VR46",
+      "points": 306
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2018 Moto3 World Championship",
+     "rounds": 19,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Martín",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Del Conca Gresini Moto3",
+      "points": 260
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 2017,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2017 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 298
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2017 Moto2 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Franco Morbidelli",
+      "flag": "Italy",
+      "bike": "Kalex",
+      "team": null,
+      "points": 308
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2017 Moto3 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Joan Mir",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 341
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 2016,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2016 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 298
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2016 Moto2 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Johann Zarco",
+      "flag": "France",
+      "bike": "Kalex",
+      "team": null,
+      "points": 276
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2016 Moto3 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Brad Binder",
+      "flag": "South Africa",
+      "bike": "KTM",
+      "team": null,
+      "points": 319
+     },
+     "constructorChampion": "KTM"
+    }
+   }
+  },
+  {
+   "year": 2015,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2015 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Lorenzo",
+      "flag": "Spain",
+      "bike": "Yamaha",
+      "team": "Movistar Yamaha MotoGP",
+      "points": 330
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2015 Moto2 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Johann Zarco",
+      "flag": "France",
+      "bike": "Kalex",
+      "team": null,
+      "points": 352
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2015 Moto3 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Danny Kent",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 260
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 2014,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2014 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 362
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2014 Moto2 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Esteve Rabat",
+      "flag": "Spain",
+      "bike": "Kalex",
+      "team": null,
+      "points": 346
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2014 Moto3 World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Álex Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 278
+     },
+     "constructorChampion": "KTM"
+    }
+   }
+  },
+  {
+   "year": 2013,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2013 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 334
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2013 Moto2 World Championship",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Pol Espargaró",
+      "flag": "Spain",
+      "bike": "Kalex",
+      "team": null,
+      "points": 265
+     },
+     "constructorChampion": "Kalex"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2013 Moto3 World Championship",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Maverick Viñales",
+      "flag": "Spain",
+      "bike": "KTM",
+      "team": null,
+      "points": 323
+     },
+     "constructorChampion": "KTM"
+    }
+   }
+  },
+  {
+   "year": 2012,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2012 MotoGP World Championship",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Lorenzo",
+      "flag": "Spain",
+      "bike": "Yamaha",
+      "team": "Yamaha Factory Racing",
+      "points": 350
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2012 Moto2 World Championship",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Suter",
+      "team": null,
+      "points": 328
+     },
+     "constructorChampion": "Suter"
+    },
+    "lightweight": {
+     "name": "Moto3",
+     "title": "2012 Moto3 World Championship",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Sandro Cortese",
+      "flag": "Germany",
+      "bike": "KTM",
+      "team": null,
+      "points": 325
+     },
+     "constructorChampion": "KTM"
+    }
+   }
+  },
+  {
+   "year": 2011,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2011 Grand Prix motorcycle racing season",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Casey Stoner",
+      "flag": "Australia",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 350
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2011 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Stefan Bradl",
+      "flag": "Germany",
+      "bike": "Kalex",
+      "team": null,
+      "points": 274
+     },
+     "constructorChampion": "Suter"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2011 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Nicolás Terol",
+      "flag": "Spain",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 302
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2010,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2010 Grand Prix motorcycle racing season",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Lorenzo",
+      "flag": "Spain",
+      "bike": "Yamaha",
+      "team": "Fiat Yamaha Team",
+      "points": 383
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "Moto2",
+     "title": "2010 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Toni Elías",
+      "flag": "Spain",
+      "bike": "Moriwaki",
+      "team": null,
+      "points": 271
+     },
+     "constructorChampion": "Suter"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2010 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Marc Márquez",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 310
+     },
+     "constructorChampion": "Derbi"
+    }
+   }
+  },
+  {
+   "year": 2009,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2009 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Yamaha",
+      "team": "Fiat Yamaha Team",
+      "points": 306
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2009 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Hiroshi Aoyama",
+      "flag": "Japan",
+      "bike": "Honda",
+      "team": null,
+      "points": 261
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2009 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Julián Simón",
+      "flag": "Spain",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 289
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2008,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2008 Grand Prix motorcycle racing season",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Yamaha",
+      "team": "Fiat Yamaha Team",
+      "points": 373
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2008 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Marco Simoncelli",
+      "flag": "Italy",
+      "bike": "Gilera",
+      "team": null,
+      "points": 281
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2008 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Di Meglio",
+      "flag": "France",
+      "bike": "Derbi",
+      "team": null,
+      "points": 264
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2007,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2007 Grand Prix motorcycle racing season",
+     "rounds": 18,
+     "raceData": true,
+     "champion": {
+      "rider": "Casey Stoner",
+      "flag": "Australia",
+      "bike": "Ducati",
+      "team": "Ducati Marlboro Team",
+      "points": 367
+     },
+     "constructorChampion": "Ducati"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2007 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Lorenzo",
+      "flag": "Spain",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 312
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2007 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Gábor Talmácsi",
+      "flag": "Hungary",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 282
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2006,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2006 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Nicky Hayden",
+      "flag": "United States",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 252
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2006 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Lorenzo",
+      "flag": "Spain",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 289
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2006 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Álvaro Bautista",
+      "flag": "Spain",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 338
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2005,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2005 Grand Prix motorcycle racing season",
+     "rounds": 17,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Yamaha",
+      "team": "Gauloises Yamaha Team",
+      "points": 367
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2005 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Daniel Pedrosa",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 309
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2005 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Thomas Lüthi",
+      "flag": "Switzerland",
+      "bike": "Honda",
+      "team": null,
+      "points": 242
+     },
+     "constructorChampion": "KTM"
+    }
+   }
+  },
+  {
+   "year": 2004,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2004 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Yamaha",
+      "team": "Gauloises Fortuna Yamaha",
+      "points": 304
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2004 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Daniel Pedrosa",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 317
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2004 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Andrea Dovizioso",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": null,
+      "points": 293
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2003,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2003 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": "Repsol Honda",
+      "points": 357
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2003 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Manuel Poggiali",
+      "flag": "San Marino",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 249
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2003 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Daniel Pedrosa",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 223
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2002,
+   "classes": {
+    "premier": {
+     "name": "MotoGP",
+     "title": "2002 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": "Repsol Honda Team",
+      "points": 355
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2002 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Marco Melandri",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 298
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2002 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Arnaud Vincent",
+      "flag": "France",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 273
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 2001,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "2001 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": null,
+      "points": 325
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2001 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Daijiro Kato",
+      "flag": "Japan",
+      "bike": "Honda",
+      "team": null,
+      "points": 322
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2001 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Manuel Poggiali",
+      "flag": "San Marino",
+      "bike": "Gilera",
+      "team": null,
+      "points": 241
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 2000,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "2000 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Kenny Roberts Jr.",
+      "flag": "United States",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 258
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "2000 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Olivier Jacque",
+      "flag": "France",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 279
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "2000 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Roberto Locatelli",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 230
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 1999,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1999 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Àlex Crivillé",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 267
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1999 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 309
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1999 Grand Prix motorcycle racing season",
+     "rounds": 16,
+     "raceData": true,
+     "champion": {
+      "rider": "Emilio Alzamora",
+      "flag": "Spain",
+      "bike": "Honda",
+      "team": null,
+      "points": 227
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 1998,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1998 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Mick Doohan",
+      "flag": "Australia",
+      "bike": "Honda",
+      "team": null,
+      "points": 260
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1998 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Loris Capirossi",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 224
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1998 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Kazuto Sakata",
+      "flag": "Japan",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 229
+     },
+     "constructorChampion": "Honda"
+    }
+   }
+  },
+  {
+   "year": 1997,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1997 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Mick Doohan",
+      "flag": "Australia",
+      "bike": "Honda",
+      "team": null,
+      "points": 340
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1997 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Biaggi",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": null,
+      "points": 250
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1997 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Valentino Rossi",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 321
+     },
+     "constructorChampion": "Aprilia"
+    }
+   }
+  },
+  {
+   "year": 1996,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1996 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Mick Doohan",
+      "flag": "Australia",
+      "bike": "Honda NSR500",
+      "team": null,
+      "points": 309
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1996 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Biaggi",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 274
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1996 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Haruchika Aoki",
+      "flag": "Japan",
+      "bike": "Honda",
+      "team": null,
+      "points": 220
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1996 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Darren Dixon / Andy Hetherington",
+      "flag": null,
+      "bike": "Windle-ADM",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "LCR-ADM"
+    }
+   }
+  },
+  {
+   "year": 1995,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1995 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Mick Doohan",
+      "flag": "Australia",
+      "bike": "Honda NSR500",
+      "team": null,
+      "points": 248
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1995 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Biaggi",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 283
+     },
+     "constructorChampion": "Aprilia"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1995 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Haruchika Aoki",
+      "flag": "Japan",
+      "bike": "Honda",
+      "team": null,
+      "points": 224
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1995 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Darren Dixon / Andy Hetherington",
+      "flag": null,
+      "bike": "Windle-ADM",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "LCR-ADM"
+    }
+   }
+  },
+  {
+   "year": 1994,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1994 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Mick Doohan",
+      "flag": "Australia",
+      "bike": "Honda NSR500",
+      "team": null,
+      "points": 317
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1994 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Biaggi",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 234
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1994 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Kazuto Sakata",
+      "flag": "Japan",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 224
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1994 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Rolf Biland / Kurt Waltisperg",
+      "flag": null,
+      "bike": "LCR-Swissauto V4",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "LCR-ADM"
+    }
+   }
+  },
+  {
+   "year": 1993,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1993 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Kevin Schwantz",
+      "flag": "United States",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 248
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1993 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Tetsuya Harada",
+      "flag": "Japan",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 197
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1993 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Dirk Raudies",
+      "flag": "Germany",
+      "bike": "5",
+      "team": "Europa Raudies-Honda",
+      "points": 280
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1993 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Rolf Biland / Kurt Waltisperg",
+      "flag": null,
+      "bike": "LCR-Krauser",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1992,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1992 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Wayne Rainey",
+      "flag": "United States",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 140
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1992 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Luca Cadalora",
+      "flag": "Italy",
+      "bike": "NSR250",
+      "team": "Rothmans-Honda",
+      "points": 203
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1992 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Alessandro Gramigni",
+      "flag": "Italy",
+      "bike": "Aprilia",
+      "team": null,
+      "points": 134
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1992 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Rolf Biland / Kurt Waltisperg",
+      "flag": null,
+      "bike": "LCR-Krauser",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1991,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1991 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Wayne Rainey",
+      "flag": "United States",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 233
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1991 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Luca Cadalora",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": null,
+      "points": 237
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1991 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Loris Capirossi",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": null,
+      "points": 200
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1991 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Steve Webster / Gavin Simmons",
+      "flag": null,
+      "bike": "LCR-Krauser",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1990,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1990 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Wayne Rainey",
+      "flag": "United States",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 255
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1990 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "John Kocinski",
+      "flag": "United States",
+      "bike": "YZR250",
+      "team": "Marlboro-Yamaha Roberts",
+      "points": 223
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1990 Grand Prix motorcycle racing season",
+     "rounds": 14,
+     "raceData": true,
+     "champion": {
+      "rider": "Loris Capirossi",
+      "flag": "Italy",
+      "bike": "Honda",
+      "team": null,
+      "points": 182
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1990 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Alain Michel / Simon Birchall",
+      "flag": null,
+      "bike": "LCR-Krauser",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1989,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1989 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Eddie Lawson",
+      "flag": "United States",
+      "bike": "NSR500",
+      "team": "Rothmans-Kanemoto Honda-HRC",
+      "points": 228
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1989 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Sito Pons",
+      "flag": "Spain",
+      "bike": "NSR250",
+      "team": "Campsa-Honda",
+      "points": 262
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1989 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Àlex Crivillé",
+      "flag": "Spain",
+      "bike": "JJ Cobas",
+      "team": null,
+      "points": 166
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "80cc",
+     "title": "1989 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Manuel Herreros",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 92
+     },
+     "constructorChampion": "Krauser"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1989 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Steve Webster / Tony Hewitt",
+      "flag": null,
+      "bike": "LCR-Krauser",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1988,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1988 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Eddie Lawson",
+      "flag": "United States",
+      "bike": "YZR500",
+      "team": "Marlboro Yamaha-Agostini",
+      "points": 252
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1988 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Sito Pons",
+      "flag": "Spain",
+      "bike": "NSR250",
+      "team": "Campsa-Honda",
+      "points": 231
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1988 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Martinez",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 197
+     },
+     "constructorChampion": "Derbi"
+    },
+    "50cc-80cc": {
+     "name": "80cc",
+     "title": "1988 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Martínez",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 137
+     },
+     "constructorChampion": "Derbi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1988 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Steve Webster / Tony Hewitt, Gavin Simmons",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1987,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1987 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Wayne Gardner",
+      "flag": "Australia",
+      "bike": "NSR500",
+      "team": "Rothmans Honda-HRC",
+      "points": 178
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1987 Grand Prix motorcycle racing season",
+     "rounds": 15,
+     "raceData": true,
+     "champion": {
+      "rider": "Anton Mang",
+      "flag": "West Germany",
+      "bike": "NSR250",
+      "team": "Rothmans-Honda",
+      "points": 136
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1987 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Fausto Gresini",
+      "flag": "Italy",
+      "bike": "Garelli",
+      "team": null,
+      "points": 150
+     },
+     "constructorChampion": "Garelli"
+    },
+    "50cc-80cc": {
+     "name": "80cc",
+     "title": "1987 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Martínez",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 129
+     },
+     "constructorChampion": "Derbi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1987 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Steve Webster / Tony Hewitt",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Krauser"
+    }
+   }
+  },
+  {
+   "year": 1986,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1986 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Eddie Lawson",
+      "flag": "United States",
+      "bike": "YZR500",
+      "team": "Marlboro Yamaha-Agostini",
+      "points": 139
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1986 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlos Lavado",
+      "flag": "Venezuela",
+      "bike": "YZR250",
+      "team": "HB Venemotos-Yamaha",
+      "points": 114
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1986 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Luca Cadalora",
+      "flag": "Italy",
+      "bike": "Garelli",
+      "team": null,
+      "points": 122
+     },
+     "constructorChampion": "Garelli"
+    },
+    "50cc-80cc": {
+     "name": "80cc",
+     "title": "1986 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Jorge Martínez",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 94
+     },
+     "constructorChampion": "Derbi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1986 Grand Prix motorcycle racing season",
+     "rounds": 1,
+     "raceData": true,
+     "champion": {
+      "rider": "Egbert Streuer / Bernard Schnieders",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1985,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1985 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Freddie Spencer",
+      "flag": "United States",
+      "bike": "NSR500",
+      "team": "Rothmans Honda-HRC",
+      "points": 141
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1985 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Freddie Spencer",
+      "flag": "United States",
+      "bike": "RS250RW",
+      "team": "Rothmans Honda-HRC",
+      "points": 127
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1985 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Fausto Gresini",
+      "flag": "Italy",
+      "bike": "Garelli",
+      "team": null,
+      "points": 109
+     },
+     "constructorChampion": "MBA"
+    },
+    "50cc-80cc": {
+     "name": "80cc",
+     "title": "1985 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Stefan Dörflinger",
+      "flag": "Switzerland",
+      "bike": "Krauser",
+      "team": null,
+      "points": 86
+     },
+     "constructorChampion": "Krauser"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1985 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Egbert Streuer / Bernard Schnieders",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1984,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1984 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Eddie Lawson",
+      "flag": "United States",
+      "bike": "YZR500",
+      "team": "Marlboro Yamaha-Agostini",
+      "points": 142
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1984 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Christian Sarron",
+      "flag": "France",
+      "bike": "TZ250",
+      "team": "Sonauto Gauloises-Yamaha",
+      "points": 109
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1984 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Garelli",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Garelli"
+    },
+    "50cc-80cc": {
+     "name": "80cc",
+     "title": "1984 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Stefan Dörflinger",
+      "flag": "Switzerland",
+      "bike": "Zündapp",
+      "team": null,
+      "points": 82
+     },
+     "constructorChampion": "Zündapp"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1984 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Egbert Streuer / Bernard Schnieders",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1983,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1983 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Freddie Spencer",
+      "flag": "United States",
+      "bike": "NS500",
+      "team": "HRC-Honda",
+      "points": 144
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1983 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlos Lavado",
+      "flag": "Venezuela",
+      "bike": "YZR250",
+      "team": "Venemotos-Yamaha",
+      "points": 100
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1983 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Ángel Nieto",
+      "flag": "Spain",
+      "bike": "Garelli",
+      "team": null,
+      "points": 102
+     },
+     "constructorChampion": "MBA"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1983 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Stefan Dörflinger",
+      "flag": "Switzerland",
+      "bike": "Krauser",
+      "team": null,
+      "points": 81
+     },
+     "constructorChampion": "Garelli"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1983 Grand Prix motorcycle racing season",
+     "rounds": 1,
+     "raceData": true,
+     "champion": {
+      "rider": "Rolf Biland / Kurt Waltisperg",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1982,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1982 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Franco Uncini",
+      "flag": "Italy",
+      "bike": "RG500",
+      "team": "Gallina-Suzuki",
+      "points": 103
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1982 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Jean-Louis Tournadre",
+      "flag": "France",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 118
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1982 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Garelli",
+      "team": null,
+      "points": 111
+     },
+     "constructorChampion": "Garelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1982 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Anton Mang",
+      "flag": "West Germany",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 81
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1982 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Stefan Dörflinger",
+      "flag": "Switzerland",
+      "bike": "Kreidler",
+      "team": null,
+      "points": 81
+     },
+     "constructorChampion": null
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1982 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Werner Schwärzel / Andreas Huber",
+      "flag": null,
+      "bike": "Seymaz-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1981,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1981 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Marco Lucchinelli",
+      "flag": "Italy",
+      "bike": "RG500",
+      "team": "Nava Gallina-Suzuki",
+      "points": 105
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1981 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Anton Mang",
+      "flag": "West Germany",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 160
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1981 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Minarelli",
+      "team": null,
+      "points": 140
+     },
+     "constructorChampion": "Minarelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1981 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Anton Mang",
+      "flag": "West Germany",
+      "bike": "Kawasaki KR350",
+      "team": null,
+      "points": 103
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1981 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Ricardo Tormo",
+      "flag": "Spain",
+      "bike": "Bultaco",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Bultaco"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1981 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Rolf Biland / Kurt Waltisperg",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1980,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1980 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Kenny Roberts",
+      "flag": "United States",
+      "bike": "YZR500",
+      "team": "Yamaha International",
+      "points": 87
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1980 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Anton Mang",
+      "flag": "West Germany",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 128
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1980 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Pier Paolo Bianchi",
+      "flag": "Italy",
+      "bike": "MBA",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Minarelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1980 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Jon Ekerold",
+      "flag": "South Africa",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 63
+     },
+     "constructorChampion": "Bimota-Yamaha"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1980 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Eugenio Lazzarini",
+      "flag": "Italy",
+      "bike": "Iprem",
+      "team": null,
+      "points": 74
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1980 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Jock Taylor / Benga Johansson",
+      "flag": null,
+      "bike": "Windle-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1979,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1979 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Kenny Roberts",
+      "flag": "United States",
+      "bike": "YZR500",
+      "team": "Yamaha USA",
+      "points": 113
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1979 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Kork Ballington",
+      "flag": "South Africa",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 141
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1979 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Minarelli",
+      "team": null,
+      "points": 120
+     },
+     "constructorChampion": "Minarelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1979 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Kork Ballington",
+      "flag": "South Africa",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 99
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1979 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Eugenio Lazzarini",
+      "flag": "Italy",
+      "bike": "Kreidler",
+      "team": null,
+      "points": 75
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1979 Grand Prix motorcycle racing season",
+     "rounds": 1,
+     "raceData": true,
+     "champion": {
+      "rider": "Bruno Holzer / Charlie Maierhans",
+      "flag": null,
+      "bike": "LCR-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1978,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1978 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Kenny Roberts",
+      "flag": "United States",
+      "bike": "YZR500",
+      "team": "Yamaha USA",
+      "points": 110
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1978 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Kork Ballington",
+      "flag": "South Africa",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 124
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1978 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Eugenio Lazzarini",
+      "flag": "Italy",
+      "bike": "MBA",
+      "team": null,
+      "points": 114
+     },
+     "constructorChampion": "Minarelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1978 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Kork Ballington",
+      "flag": "South Africa",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 134
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1978 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Ricardo Tormo",
+      "flag": "Spain",
+      "bike": "Bultaco",
+      "team": null,
+      "points": 99
+     },
+     "constructorChampion": "Bultaco"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1978 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Rolf Biland / Kenneth Williams",
+      "flag": null,
+      "bike": "TTM-Yamaha TZ500, BEO-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1977,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1977 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Barry Sheene",
+      "flag": "United Kingdom",
+      "bike": "RG500",
+      "team": "Heron-Suzuki",
+      "points": 107
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1977 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Mario Lega",
+      "flag": "Italy",
+      "bike": "Morbidelli",
+      "team": null,
+      "points": 85
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1977 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Pier Paolo Bianchi",
+      "flag": "Italy",
+      "bike": "Morbidelli",
+      "team": null,
+      "points": 131
+     },
+     "constructorChampion": "Morbidelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1977 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Takazumi Katayama",
+      "flag": "Japan",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 95
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1977 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Ángel Nieto",
+      "flag": null,
+      "bike": "Bultaco",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Bultaco"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1977 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "George O'Dell / Kenny Arthur, Cliff Holland",
+      "flag": null,
+      "bike": "Windle-Yamaha TZ500, Seymaz-Yamaha TZ500",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Yamaha"
+    }
+   }
+  },
+  {
+   "year": 1976,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1976 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Barry Sheene",
+      "flag": "United Kingdom",
+      "bike": "RG500",
+      "team": "Heron-Suzuki",
+      "points": 72
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1976 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Walter Villa",
+      "flag": "Italy",
+      "bike": "Aermacchi Harley-Davidson",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Harley-Davidson"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1976 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Pier Paolo Bianchi",
+      "flag": "Italy",
+      "bike": "Morbidelli",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Morbidelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1976 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Walter Villa",
+      "flag": "Italy",
+      "bike": "Aermacchi Harley-Davidson",
+      "team": null,
+      "points": 76
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1976 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Ángel Nieto",
+      "flag": "Spain",
+      "bike": "Bultaco",
+      "team": null,
+      "points": 85
+     },
+     "constructorChampion": "Bultaco"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1976 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Rolf Steinhausen / Josef Huber",
+      "flag": null,
+      "bike": "Busch-König",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "König"
+    }
+   }
+  },
+  {
+   "year": 1975,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1975 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "YZR500",
+      "team": "Yamaha Motor NV",
+      "points": 84
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1975 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Walter Villa",
+      "flag": "Italy",
+      "bike": "Harley-Davidson RR250",
+      "team": null,
+      "points": 85
+     },
+     "constructorChampion": "Harley-Davidson"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1975 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Paolo Pileri",
+      "flag": "Italy",
+      "bike": "Morbidelli",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Morbidelli"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1975 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Johnny Cecotto",
+      "flag": "Venezuela",
+      "bike": "Yamaha TZ350",
+      "team": null,
+      "points": 78
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1975 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Kreidler",
+      "team": null,
+      "points": 75
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1975 Grand Prix motorcycle racing season",
+     "rounds": 0,
+     "raceData": false,
+     "champion": {
+      "rider": "Rolf Steinhausen / Josef Huber",
+      "flag": null,
+      "bike": "Busch-König",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "König"
+    }
+   }
+  },
+  {
+   "year": 1974,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1974 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "MV500",
+      "team": "MV Agusta",
+      "points": 82
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1974 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Walter Villa",
+      "flag": "Italy",
+      "bike": "Harley-Davidson RR250",
+      "team": null,
+      "points": 77
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1974 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Kent Andersson",
+      "flag": "Sweden",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 87
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1974 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "Yamaha TZ350",
+      "team": null,
+      "points": 75
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1974 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Henk van Kessel",
+      "flag": "Netherlands",
+      "bike": "Van Veen Kreidler",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1974 Grand Prix motorcycle racing season",
+     "rounds": 1,
+     "raceData": true,
+     "champion": {
+      "rider": "Klaus Enders / Ralf Engelhardt",
+      "flag": null,
+      "bike": "Busch-BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "König"
+    }
+   }
+  },
+  {
+   "year": 1973,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1973 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "MV500",
+      "team": "MV Agusta",
+      "points": 84
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1973 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Dieter Braun",
+      "flag": "West Germany",
+      "bike": "Yamaha TZ250",
+      "team": null,
+      "points": 80
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1973 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Kent Andersson",
+      "flag": "Sweden",
+      "bike": "Yamaha TA125",
+      "team": null,
+      "points": 99
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1973 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta 350",
+      "team": null,
+      "points": 84
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1973 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Jan de Vries",
+      "flag": "Netherlands",
+      "bike": "Kreidler",
+      "team": null,
+      "points": 60
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1973 Grand Prix motorcycle racing season",
+     "rounds": 1,
+     "raceData": true,
+     "champion": {
+      "rider": "Klaus Enders / Ralf Engelhardt",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1972,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1972 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 105
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1972 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Jarno Saarinen",
+      "flag": "Finland",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 94
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1972 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 97
+     },
+     "constructorChampion": "Derbi"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1972 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 102
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1972 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 69
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1972 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Klaus Enders / Ralf Engelhardt",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1971,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1971 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1971 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 73
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1971 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 87
+     },
+     "constructorChampion": "Derbi"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1971 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1971 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Jan De Vries",
+      "flag": "Netherlands",
+      "bike": "Kreidler",
+      "team": null,
+      "points": 75
+     },
+     "constructorChampion": "Kreidler"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1971 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Horst Owesle / Julius Kremer, Peter Rutterford",
+      "flag": null,
+      "bike": "Münch-URS",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1970,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1970 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1970 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Rodney Gould",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 102
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1970 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Dieter Braun",
+      "flag": "West Germany",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 84
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1970 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1970 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 87
+     },
+     "constructorChampion": "Derbi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1970 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Klaus Enders / Ralf Engelhardt, Wolfgang Kalauch",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1969,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1969 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 105
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1969 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Kel Carruthers",
+      "flag": "Australia",
+      "bike": "Benelli",
+      "team": null,
+      "points": 89
+     },
+     "constructorChampion": "Benelli"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1969 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Dave Simmonds",
+      "flag": "United Kingdom",
+      "bike": "Kawasaki",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "Kawasaki"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1969 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 90
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1969 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Angel Nieto",
+      "flag": "Spain",
+      "bike": "Derbi",
+      "team": null,
+      "points": 76
+     },
+     "constructorChampion": "Derbi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1969 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Klaus Enders / Ralf Engelhardt",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1968,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1968 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1968 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 46
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1968 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1968 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1968 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Hans-Georg Anscheidt",
+      "flag": "West Germany",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1968 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Helmut Fath / Wolfgang Kalauch",
+      "flag": null,
+      "bike": "URS",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1967,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1967 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 46
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1967 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 50
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1967 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Bill Ivy",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 56
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1967 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1967 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Hans-Georg Anscheidt",
+      "flag": "West Germany",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1967 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Klaus Enders / Ralf Engelhardt",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1966,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1966 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Giacomo Agostini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 36
+     },
+     "constructorChampion": "Honda"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1966 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 56
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1966 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Luigi Taveri",
+      "flag": "Switzerland",
+      "bike": "Honda",
+      "team": null,
+      "points": 46
+     },
+     "constructorChampion": "Honda"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1966 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1966 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Hans-Georg Anscheidt",
+      "flag": "West Germany",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1966 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Fritz Scheidegger / John Robinson",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1965,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1965 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1965 Grand Prix motorcycle racing season",
+     "rounds": 13,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 56
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1965 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Hugh Anderson",
+      "flag": "New Zealand",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 56
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1965 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Jim Redman",
+      "flag": "Rhodesia",
+      "bike": "Honda",
+      "team": null,
+      "points": 38
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1965 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Ralph Bryans",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 36
+     },
+     "constructorChampion": "Honda"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1965 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Fritz Scheidegger / John Robinson",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1964,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1964 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1964 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Phil Read",
+      "flag": "United Kingdom",
+      "bike": "Yamaha",
+      "team": null,
+      "points": 46
+     },
+     "constructorChampion": "Yamaha"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1964 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Luigi Taveri",
+      "flag": "Switzerland",
+      "bike": "Honda",
+      "team": null,
+      "points": 46
+     },
+     "constructorChampion": "Honda"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1964 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Jim Redman",
+      "flag": "Rhodesia",
+      "bike": "Honda",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1964 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Hugh Anderson",
+      "flag": "New Zealand",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 38
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1964 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Deubel / Emil Hörner",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1963,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1963 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1963 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Jim Redman",
+      "flag": "Federation of Rhodesia and Nyasaland",
+      "bike": "Honda",
+      "team": null,
+      "points": 44
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1963 Grand Prix motorcycle racing season",
+     "rounds": 12,
+     "raceData": true,
+     "champion": {
+      "rider": "Hugh Anderson",
+      "flag": "New Zealand",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 54
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1963 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Jim Redman",
+      "flag": "Federation of Rhodesia and Nyasaland",
+      "bike": "Honda",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1963 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Hugh Anderson",
+      "flag": "New Zealand",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 34
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1963 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Deubel / Emil Hörner",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1962,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1962 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1962 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Jim Redman",
+      "flag": "Federation of Rhodesia and Nyasaland",
+      "bike": "Honda",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1962 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Luigi Taveri",
+      "flag": "Switzerland",
+      "bike": "Honda",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "Honda"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1962 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Jim Redman",
+      "flag": "Federation of Rhodesia and Nyasaland",
+      "bike": "Honda",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "Honda"
+    },
+    "50cc-80cc": {
+     "name": "50cc",
+     "title": "1962 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Ernst Degner",
+      "flag": "West Germany",
+      "bike": "Suzuki",
+      "team": null,
+      "points": 41
+     },
+     "constructorChampion": "Suzuki"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1962 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Deubel / Emil Hörner",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1961,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1961 Grand Prix motorcycle racing season",
+     "rounds": 10,
+     "raceData": true,
+     "champion": {
+      "rider": "Gary Hocking",
+      "flag": "Federation of Rhodesia and Nyasaland",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1961 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Mike Hailwood",
+      "flag": "United Kingdom",
+      "bike": "Honda",
+      "team": null,
+      "points": 44
+     },
+     "constructorChampion": "Honda"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1961 Grand Prix motorcycle racing season",
+     "rounds": 11,
+     "raceData": true,
+     "champion": {
+      "rider": "Tom Phillis",
+      "flag": "Australia",
+      "bike": "Honda",
+      "team": null,
+      "points": 44
+     },
+     "constructorChampion": "Honda"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1961 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Gary Hocking",
+      "flag": "Federation of Rhodesia and Nyasaland",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1961 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Max Deubel / Emil Hörner",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1960,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1960 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1960 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1960 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 24
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1960 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 22
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1960 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Helmut Fath / Alfred Wohlgemuth",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1959,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1959 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1959 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1959 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1959 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 48
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1959 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Walter Schneider / Hans Strauß",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1958,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1958 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1958 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Tarquinio Provini",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1958 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1958 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1958 Grand Prix motorcycle racing season",
+     "rounds": 4,
+     "raceData": true,
+     "champion": {
+      "rider": "Walter Schneider / Hans Strauß",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1957,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1957 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Libero Liberati",
+      "flag": "Italy",
+      "bike": "Gilera",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "Gilera"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1957 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Cecil Sandford",
+      "flag": "United Kingdom",
+      "bike": "Mondial",
+      "team": null,
+      "points": 26
+     },
+     "constructorChampion": "Mondial"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1957 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Tarquinio Provini",
+      "flag": "Italy",
+      "bike": "Mondial",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "Mondial"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1957 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Keith Campbell",
+      "flag": "Australia",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "Gilera"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1957 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Fritz Hillebrand / Manfred Grunwal",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1956,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1956 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "John Surtees",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 24
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1956 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1956 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1956 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Bill Lomas",
+      "flag": "United Kingdom",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 24
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1956 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Wilhelm Noll / Fritz Cron",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1955,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1955 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Geoff Duke",
+      "flag": "United Kingdom",
+      "bike": "Gilera",
+      "team": null,
+      "points": 36
+     },
+     "constructorChampion": "Gilera"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1955 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Hermann Paul Müller",
+      "flag": "West Germany",
+      "bike": "NSU",
+      "team": null,
+      "points": 16
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1955 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1955 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Bill Lomas",
+      "flag": "United Kingdom",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1955 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Willi Faust / Karl Remmert",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "BMW"
+    }
+   }
+  },
+  {
+   "year": 1954,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1954 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Geoff Duke",
+      "flag": "United Kingdom",
+      "bike": "Gilera",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "Gilera"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1954 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Werner Haas",
+      "flag": "West Germany",
+      "bike": "NSU",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "NSU"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1954 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Rupert Hollaus",
+      "flag": "Austria",
+      "bike": "NSU",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "NSU"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1954 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Fergus Anderson",
+      "flag": "United Kingdom",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 38
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1954 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Wilhelm Noll / Fritz Cron",
+      "flag": null,
+      "bike": "BMW RS54",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Norton"
+    }
+   }
+  },
+  {
+   "year": 1953,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1953 Grand Prix motorcycle racing season",
+     "rounds": 9,
+     "raceData": true,
+     "champion": {
+      "rider": "Geoff Duke",
+      "flag": "United Kingdom",
+      "bike": "Gilera",
+      "team": null,
+      "points": 38
+     },
+     "constructorChampion": "Gilera"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1953 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Werner Haas",
+      "flag": "West Germany",
+      "bike": "NSU",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "NSU"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1953 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Werner Haas",
+      "flag": "West Germany",
+      "bike": "NSU",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1953 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Fergus Anderson",
+      "flag": "United Kingdom",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 34
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1953 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Eric Oliver / Stanley Dibben",
+      "flag": null,
+      "bike": "Norton Manx",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Norton"
+    }
+   }
+  },
+  {
+   "year": 1952,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1952 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Umberto Masetti",
+      "flag": "Italy",
+      "bike": "Gilera",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "Gilera"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1952 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Enrico Lorenzetti",
+      "flag": "Italy",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1952 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Cecil Sandford",
+      "flag": "United Kingdom",
+      "bike": "MV Agusta",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "MV Agusta"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1952 Grand Prix motorcycle racing season",
+     "rounds": 7,
+     "raceData": true,
+     "champion": {
+      "rider": "Geoff Duke",
+      "flag": "United Kingdom",
+      "bike": "Norton",
+      "team": null,
+      "points": 32
+     },
+     "constructorChampion": "Norton"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1952 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Cyril Smith / Bob Clements, Les Nutt",
+      "flag": null,
+      "bike": "Norton Manx",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Norton"
+    }
+   }
+  },
+  {
+   "year": 1951,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1951 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Geoff Duke",
+      "flag": "United Kingdom",
+      "bike": "Norton",
+      "team": null,
+      "points": 35
+     },
+     "constructorChampion": "Norton"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1951 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Bruno Ruffo",
+      "flag": "Italy",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 22
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1951 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Carlo Ubbiali",
+      "flag": "Italy",
+      "bike": "Mondial",
+      "team": null,
+      "points": 20
+     },
+     "constructorChampion": "Mondial"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1951 Grand Prix motorcycle racing season",
+     "rounds": 8,
+     "raceData": true,
+     "champion": {
+      "rider": "Geoff Duke",
+      "flag": "United Kingdom",
+      "bike": "Norton",
+      "team": null,
+      "points": 40
+     },
+     "constructorChampion": "Norton"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1951 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Eric Oliver / Lorenzo Dobelli",
+      "flag": null,
+      "bike": "Norton Manx",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Norton"
+    }
+   }
+  },
+  {
+   "year": 1950,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1950 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Umberto Masetti",
+      "flag": "Italy",
+      "bike": "Gilera",
+      "team": null,
+      "points": 28
+     },
+     "constructorChampion": "Norton"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1950 Grand Prix motorcycle racing season",
+     "rounds": 4,
+     "raceData": true,
+     "champion": {
+      "rider": "Dario Ambrosini",
+      "flag": "Italy",
+      "bike": "Benelli",
+      "team": null,
+      "points": 24
+     },
+     "constructorChampion": "Benelli"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1950 Grand Prix motorcycle racing season",
+     "rounds": 3,
+     "raceData": true,
+     "champion": {
+      "rider": "Bruno Ruffo",
+      "flag": "Italy",
+      "bike": "Mondial",
+      "team": null,
+      "points": 17
+     },
+     "constructorChampion": "Mondial"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1950 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Bob Foster",
+      "flag": "United Kingdom",
+      "bike": "Velocette",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "Velocette"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1950 Grand Prix motorcycle racing season",
+     "rounds": 3,
+     "raceData": true,
+     "champion": {
+      "rider": "Eric Oliver / Lorenzo Dobelli",
+      "flag": null,
+      "bike": "Norton Manx",
+      "team": null,
+      "points": null
+     },
+     "constructorChampion": "Norton"
+    }
+   }
+  },
+  {
+   "year": 1949,
+   "classes": {
+    "premier": {
+     "name": "500cc",
+     "title": "1949 Grand Prix motorcycle racing season",
+     "rounds": 6,
+     "raceData": true,
+     "champion": {
+      "rider": "Leslie Graham",
+      "flag": "United Kingdom",
+      "bike": "AJS",
+      "team": null,
+      "points": 30
+     },
+     "constructorChampion": "AJS"
+    },
+    "intermediate": {
+     "name": "250cc",
+     "title": "1949 Grand Prix motorcycle racing season",
+     "rounds": 4,
+     "raceData": true,
+     "champion": {
+      "rider": "Bruno Ruffo",
+      "flag": "Italy",
+      "bike": "Moto Guzzi",
+      "team": null,
+      "points": 24
+     },
+     "constructorChampion": "Moto Guzzi"
+    },
+    "lightweight": {
+     "name": "125cc",
+     "title": "1949 Grand Prix motorcycle racing season",
+     "rounds": 3,
+     "raceData": true,
+     "champion": {
+      "rider": "Nello Pagani",
+      "flag": "Italy",
+      "bike": "Mondial",
+      "team": null,
+      "points": 27
+     },
+     "constructorChampion": "Mondial"
+    },
+    "350cc": {
+     "name": "350cc",
+     "title": "1949 Grand Prix motorcycle racing season",
+     "rounds": 5,
+     "raceData": true,
+     "champion": {
+      "rider": "Freddie Frith",
+      "flag": "United Kingdom",
+      "bike": "Velocette",
+      "team": null,
+      "points": 33
+     },
+     "constructorChampion": "Velocette"
+    },
+    "sidecar": {
+     "name": "Sidecar",
+     "title": "1949 Grand Prix motorcycle racing season",
+     "rounds": 3,
+     "raceData": true,
+     "champion": {
+      "rider": "Eric Oliver / Denis Jenkinson",
+      "flag": "United Kingdom",
+      "bike": "Norton",
+      "team": null,
+      "points": 27
+     },
+     "constructorChampion": "Norton"
+    }
+   }
+  }
+ ]
+}

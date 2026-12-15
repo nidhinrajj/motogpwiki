@@ -1,0 +1,16 @@
+{
+  "name": "motogp-wiki",
+  "version": "1.0.0",
+  "description": "MotoGP season and race wiki built from Wikipedia data",
+  "scripts": {
+    "scrape": "node scraper/scrape.mjs",
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

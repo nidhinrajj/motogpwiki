@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MotoGP Wiki · Every Grand Prix season since 1949</title>
+  <meta name="description" content="Calendars, race results, standings, champions and rider photos for every Grand Prix motorcycle racing class since 1949: MotoGP, 500cc, 350cc, Moto2, 250cc, Moto3, 125cc, 50cc, 80cc, sidecars and MotoE.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MotoGP Wiki · Every Grand Prix season since 1949">
+  <meta property="og:description" content="Calendars, race results, standings and champions for every Grand Prix motorcycle racing class since 1949.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link button-sm" href="#app">Skip to content</a>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand title-3" href="#/" aria-label="MotoGP Wiki, home">
+        <span class="brand-mark" aria-hidden="true"><i class="ph ph-flag-checkered"></i></span>
+        <span class="brand-name"><b>MotoGP</b> <span>Wiki</span></span>
+      </a>
+      <div class="nav-links title-4">
+        <a href="#/"><i class="ph ph-calendar-blank" aria-hidden="true"></i><span>Seasons</span></a>
+        <a href="#/champions"><i class="ph ph-trophy" aria-hidden="true"></i><span>Champions</span></a>
+        <a href="#/riders"><i class="ph ph-users-three" aria-hidden="true"></i><span>Riders</span></a>
+      </div>
+      <div class="search" role="search">
+        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+        <input id="search" type="search" placeholder="Search riders, races, seasons" autocomplete="off" aria-label="Search riders, races and seasons">
+        <div id="search-results" class="search-results body-6" hidden></div>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-label="Menu">
+    <div class="search-slot"></div>
+    <a class="heading-5" href="#/"><i class="ph ph-calendar-blank" aria-hidden="true"></i>Seasons</a>
+    <a class="heading-5" href="#/champions"><i class="ph ph-trophy" aria-hidden="true"></i>Champions</a>
+    <a class="heading-5" href="#/riders"><i class="ph ph-users-three" aria-hidden="true"></i>Riders</a>
+    <a class="heading-5" href="#/about"><i class="ph ph-info" aria-hidden="true"></i>About</a>
+  </div>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div class="footer-inner">
+    <footer class="footer body-6">
+      <p>Data from <a href="https://en.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a> under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+        Photos from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>, credited on each page.
+        Not affiliated with MotoGP™ or Dorna Sports.</p>
+      <nav aria-label="Footer">
+        <a href="#/about">About</a>
+        <a href="#/about/privacy">Privacy</a>
+        <a href="#/about/terms">Terms of use</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
